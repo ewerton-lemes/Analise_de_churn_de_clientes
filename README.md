@@ -18,6 +18,8 @@ Base de dados fictícia de clientes de um aplicativo de delivery chamado ToComFo
 - Python (Pandas, Matplotlib, Seaborn, Statsmodels e woe_iv_bin).
 - Jupyter Notebook.
 
+*Obs:* Testado com Python 3.11.
+
 ## Metodologia
 
 - Consulta e integração das tabelas utilizando SQL.
