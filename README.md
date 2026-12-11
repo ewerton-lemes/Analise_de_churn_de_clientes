@@ -11,6 +11,8 @@ Base de dados fictícia de clientes de um aplicativo de delivery chamado ToComFo
 - Período de referência: 30/06/2019 a 30/10/2019.
 - Dados disponíveis no repositório: [dados](https://github.com/ewerton-lemes/Analise_de_churn_de_clientes/tree/main/dados).
 
+Essa base de dados foi disponibilizada no curso Data Analytics da Preditiva.ia. No link acima estão as tabelas dim_clientes.csv e fato_churn.csv que originalmente estão no banco de dados PostgreSQL utilizado com o DBeaver e o arquivo dados.cv que é o resultado da consulta em SQL do banco de dados.
+
 ## Ferramentas utilizadas
 
 - PostgreSQL.
