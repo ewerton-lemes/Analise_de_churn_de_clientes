@@ -19,6 +19,7 @@ Essa base de dados foi disponibilizada no curso Data Analytics da Preditiva.ia. 
 - DBeaver.
 - Python (Pandas, Matplotlib, Seaborn, Statsmodels e woe_iv_bin).
 - Jupyter Notebook.
+- Power BI
 
 *Obs:* Testado com Python 3.11.
 
@@ -45,6 +46,11 @@ Essa base de dados foi disponibilizada no curso Data Analytics da Preditiva.ia. 
 A análise detalhada, com tabelas, cálculos, insights e recomendações de negócio, está disponível no artigo publicado no Medium.
 
 Artigo: [Leia a análise completa](https://medium.com/@ewerton_lemes/an%C3%A1lise-de-churn-de-clientes-no-aplicativo-de-delivery-tocomfome-431d672ed99f)
+
+## Dashboard
+
+Foi feito um dashboard no Power BI com o resumo das visualizações feitas na análise exploratória. A análise exploratória foi feita com todas as variáveis e separada em Perfil do Cliente, Perfil Financeiro do Cliente e Perfil no App. Veja o dashboard completo clicando na imagem
+[![Dashboard de churn no Power BI](imagens/perfil_do_cliente.png)](https://app.powerbi.com/view?r=eyJrIjoiNWQ4MjQ4OGQtNGEwZS00ZDkzLTlmYzEtNmE3YzFlYTlhMDc5IiwidCI6IjhiNTM5ZjFkLTEwZjYtNDY1NC1hOGRjLWE5ZWY5MTg5MjgwNyJ9)
 
 ## Documentação
 
