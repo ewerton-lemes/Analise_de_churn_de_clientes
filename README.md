@@ -56,7 +56,7 @@ Foi feito um dashboard no Power BI com o resumo das visualizações feitas na an
 O arquivo do Power BI também está disponível para download. Para abrir, é preciso o Power BI Desktop (gratuito, apenas para Windows).
 O painel abre normalmente. Para atualizar os dados, aponte a fonte para `dados/dados_v2.csv`.
 
-[Baixar o arquivo do Power BI]((https://github.com/ewerton-lemes/Analise_de_churn_de_clientes/tree/main/dashboards/dashboard_ churn_v1.pbix)
+[Baixar o arquivo do Power BI](https://github.com/ewerton-lemes/Analise_de_churn_de_clientes/tree/main/dashboards/dashboard_ churn_v1.pbix)
 
 ## Documentação
 
