@@ -50,7 +50,13 @@ Artigo: [Leia a análise completa](https://medium.com/@ewerton_lemes/an%C3%A1lis
 ## Dashboard
 
 Foi feito um dashboard no Power BI com o resumo das visualizações feitas na análise exploratória. A análise exploratória foi feita com todas as variáveis e separada em Perfil do Cliente, Perfil Financeiro do Cliente e Perfil no App. Veja o dashboard completo clicando na imagem
+
 [![Dashboard de churn no Power BI](imagens/perfil_do_cliente.png)](https://app.powerbi.com/view?r=eyJrIjoiNWQ4MjQ4OGQtNGEwZS00ZDkzLTlmYzEtNmE3YzFlYTlhMDc5IiwidCI6IjhiNTM5ZjFkLTEwZjYtNDY1NC1hOGRjLWE5ZWY5MTg5MjgwNyJ9)
+
+O arquivo do Power BI também está disponível para download. Para abrir, é preciso o Power BI Desktop (gratuito, apenas para Windows).
+O painel abre normalmente. Para atualizar os dados, aponte a fonte para `dados/dados_v2.csv`.
+
+[Baixar o arquivo do Power BI](dashboard/Dashboard_ churn_v1.pbix.pbix)
 
 ## Documentação
 
