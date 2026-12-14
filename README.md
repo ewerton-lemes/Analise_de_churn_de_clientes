@@ -46,6 +46,10 @@ A análise detalhada, com tabelas, cálculos, insights e recomendações de neg�
 
 Artigo: [Leia a análise completa](https://medium.com/@ewerton_lemes/an%C3%A1lise-de-churn-de-clientes-no-aplicativo-de-delivery-tocomfome-431d672ed99f)
 
+## Documentação
+
+A documentação do projeto, elaborada seguindo a metodologia CRISP-DM, também está disponível em [documentacao](https://github.com/ewerton-lemes/Analise_de_churn_de_clientes/tree/main/documentacao).
+
 ## Como reproduzir
 
 1. Baixe ou clone este repositório.
@@ -54,7 +58,3 @@ Artigo: [Leia a análise completa](https://medium.com/@ewerton_lemes/an%C3%A1lis
 
 Testado com Python 3.11. Os dados usados no notebook estão em `dados/dados.csv`
 (resultado da consulta `sql/consulta_churn.sql`).
-
-## Documentação
-
-A documentação do projeto, elaborada seguindo a metodologia CRISP-DM, também está disponível em [documentacao](https://github.com/ewerton-lemes/Analise_de_churn_de_clientes/tree/main/documentacao).
